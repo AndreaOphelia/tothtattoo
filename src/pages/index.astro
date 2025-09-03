@@ -1,15 +1,158 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
-import Button from '../components/Button.astro';
-import Link from '../components/Link.astro';
-import { Image } from 'astro:assets';
+import Button from "../components/Button.astro";
+import Link from "../components/Link.astro";
+import { Image } from "astro:assets";
 import thumbsup from "../assets/images/thumbsup.png";
 ---
+
 <MainLayout title="Titel">
-	<article>
-		<h1>Index overskrift</h1>
-		<Button>Klik!</Button>
-		<p>Link til <Link href="https://www.kea.dk" target="_blank">En anden side</Link></p>
-		<Image src={thumbsup} alt=""></Image>
-	</article>
+  <article>
+    <section id="section1" class="relative h-screen w-full max-w-7xl mx-auto">
+      <!-- H1 øverst til venstre -->
+      <div class="absolute top-10 left-10">
+        <h1 class="text-7xl md:text-8xl font-bold">
+          <span style="font-family: 'Futura Cyrillic', sans-serif;">
+            TOTH TATTOO
+          </span>
+        </h1>
+      </div>
+
+      <!-- Billedet centreret -->
+      <div class="absolute inset-0 flex items-center justify-center">
+        <img
+          src="/smoke.png"
+          alt="Billede af Andrea"
+          class="parallax-image max-w-full h-auto w-80 sm:w-80 md:w-100 lg:w-110"
+          data-speed="0.1"
+        />
+      </div>
+
+      <!-- Tekst nederst til højre -->
+      <div class="absolute bottom-10 right-10 text-right">
+        <h2>Sophus Toth</h2>
+        <h3>Portfolio</h3>
+      </div>
+
+      <!-- Explore my work nederst centreret -->
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 text-center">
+        <a href="#section2" class="flex flex-col items-center gap-2">
+          <span class="text-lg tracking-wide">Explore my work</span>
+          <!-- Pil ned (Heroicon el. Tailwind svg) -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-6 h-6 animate-bounce"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <section id="section2" class="min-h-screen bg-gray-100 p-10">
+      <h2 class="text-4xl mb-10">Her starter næste sektion</h2>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      >
+        <img
+          src="/1.png"
+          alt="Tattoo 1"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/2.png"
+          alt="Tattoo 2"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/3.png"
+          alt="Tattoo 3"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/4.png"
+          alt="Tattoo 4"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/5.png"
+          alt="Tattoo 5"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/6.png"
+          alt="Tattoo 6"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/7.png"
+          alt="Tattoo 7"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/8.png"
+          alt="Tattoo 8"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/9.png"
+          alt="Tattoo 9"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/10.png"
+          alt="Tattoo 10"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/11.png"
+          alt="Tattoo 11"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/12.png"
+          alt="Tattoo 12"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/13.png"
+          alt="Tattoo 13"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/14.png"
+          alt="Tattoo 14"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/15.png"
+          alt="Tattoo 15"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/16.png"
+          alt="Tattoo 16"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/17.png"
+          alt="Tattoo 17"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+        <img
+          src="/18.png"
+          alt="Tattoo 18"
+          class="w-full h-auto object-cover rounded-xl shadow-lg transition transform duration-300 hover:scale-105 hover:shadow-2xl hover:opacity-90"
+        />
+      </div>
+    </section>
+  </article>
 </MainLayout>
